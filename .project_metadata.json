@@ -1,0 +1,18 @@
+{
+  "files": [
+    "package.json",
+    "src/index.js",
+    "src/App.js",
+    "src/Header.js",
+    "src/Footer.js",
+    "src/index.css",
+    "public/index.html",
+    "README.md"
+  ],
+  "entry_point": "src/index.js",
+  "dependencies": [
+    "package.json"
+  ],
+  "created_at": "2025-08-05T08:21:59.914383",
+  "updated_at": "2025-08-05T08:21:59.914393"
+}
